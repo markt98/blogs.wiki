@@ -43,11 +43,17 @@ A crucial thing to consider about coding an online casino is setting goals. Why 
 Once you experiment with online casinos, you’ll want to ask yourself these relevant questions:
 
 ●	Who do I need to help me?
+
 ●	What is my budget?
+
 ●	When will I get a finished product?
+
 ●	Where can I get started?
+
 ●	Why am I doing this?
+
 ●	How can I stand out?
+
 
 If you establish clear answers to these questions, you’ll want to consider some design techniques.
 
