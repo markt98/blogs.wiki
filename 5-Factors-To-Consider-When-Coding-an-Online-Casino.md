@@ -1,5 +1,5 @@
 
-![image](https://user-images.githubusercontent.com/88540186/162410212-c4d1e436-d377-4c50-8e9d-63930e49b0c7.png)
+![Factors To Consider When Coding an Online Casino](https://user-images.githubusercontent.com/88540186/162410212-c4d1e436-d377-4c50-8e9d-63930e49b0c7.png)
 
 Online casinos became popular due to COVID-19 lockdowns around the world. Online gambling remains the driving force behind the global gambling market.
 
